@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Home </title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-white">
+    <nav class="fixed top-0 left-0 bottom-0 right-0 z-50 ">
+        <div class="flex justify-between bg-[#030c22] items-center">
+            <div class="pl-20 pt-5 pb-5 font-bold text-2xl text-orange-500  animate__animated animate__zoomIn">  credio </div>
+            <div class="text-white text-sm flex gap-10 pr-10 items-center pt-5 pb-5"> 
+                <a class="border-b-1 border-b-[#030c22] pt-1.5 pb-1.5 pl-3 pr-3 bg-[#030c22] animate-none animate__animated hover:animate__zoomIn hover:bg-[#101931] rounded-[5px] hover:cursor-pointer hover:border-b-orange-500"> Personal </a>
+                <a class="border-b-1 border-b-[#030c22] pt-1.5 pb-1.5 pl-3 pr-3 bg-[#030c22] hover:animate__animated hover:animate__fadeInUp hover:bg-[#101931] rounded-[5px] hover:cursor-pointer hover:border-b-orange-500"> Business </a>
+                <a class="border-b-1 border-b-[#030c22] pt-1.5 pb-1.5 pl-3 pr-3 bg-[#030c22] hover:animate__animated hover:animate__fadeInUp hover:bg-[#101931] rounded-[5px] hover:cursor-pointer hover:border-b-orange-500"> Corporate </a>
+                <a class="border-b-1 border-b-[#030c22] pt-1.5 pb-1.5 pl-3 pr-3 bg-[#030c22] hover:animate__animated hover:animate__fadeInUp hover:bg-[#101931] rounded-[5px] hover:cursor-pointer hover:border-b-orange-500"> Contact us </a>
+                <a href="login.html" class="pt-1.5 pb-1.5 pl-3 pr-3 bg-white rounded-[5px] text-center text-[#030c22] hover:bg-orange-500 hover:text-white"> Log-in </a>
+                <a href="index.html" class="pt-1.5 pb-1.5 pl-3 pr-3 bg-orange-500 rounded-[5px] text-center text-[#030c22] hover:bg-white-500 hover:text-white"> SignUp</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="relative w-full h-screen overflow-hidden">
+      <!-- Track -->
+      <div id="slider" class="flex h-full transition-transform duration-700 ease-in-out">
+        
+        <!-- Slide 1 (Gradient Background) -->
+        <section class="flex-none flex-row w-full h-[600px] bg-[url('/asset/400.jpg')] flex gap-2 items-center pl-20 justify-between">
+          <div>
+            <h1 class="text-5xl font-bold text-[#030C22] bg-transparent animate__animated animate__fadeInLeft  border border-orange-500 mt-7 px-6 py-6 rounded-xl">
+              Banking Made Simple
+            </h1>
+            <h1 class="text-6xl font-bold animate__animated animate__fadeInLeft  text-orange-500 "> 
+                EASY TRANSACT
+            </h1>
+          </div>
+          <div class="pr-20 pt-30 animate__animated animate__fadeInRight ">
+            <img src="/asset/bg (2).png" class="h-[30rem] w-auto" alt="">
+          </div>
+        </section>
+    
+        <!-- Slide 2 (Background Image) -->
+        <section class="flex-none w-full h-[600px] bg-[url('/asset/globe.jpg')] bg-cover gap-20 justify-between bg-center relative">
+          <div class="absolute inset-0 bg-blue-900/50"></div>
+          <div class="flex">
+            <div class="z-50 ">
+              <img src="/asset/wallet.png" alt="" class="w-[30rem] h-auto pl-20 pt-0">
+            </div>
+            <div class=" ">
+              <p class="text-6xl font-bold animate__animated animate__fadeInLeft bg-white px-3 py-3 mt-20 text-orange-500" > Earn locally </p>
+              <p class="text-6xl font-bold animate__animated animate__fadeInLeft bg-orange-600 pb-3 pt-3 px-3  text-white"> Invest globally </p>
+            </div>
+          </div>
+        </section>
+    
+        <!-- Slide 3 (Background Image) -->
+        <section class="flex-none w-full h-full bg-[url('/asset/savings.jpg')] bg-cover bg-center relative">
+          <div class="absolute inset-0 bg-black/40"></div>
+          <div class="relative z-10 grid place-items-center h-full text-white">
+            <h1 class="text-5xl font-bold px-6 py-3 bg-black/40 rounded-xl">
+              Save Smart, Live Better
+            </h1>
+          </div>
+        </section>
+      </div>
+    </div>
+    
+    <script>
+      const slider = document.getElementById('slider');
+      const slideCount = slider.children.length;
+      let index = 0;
+    
+      function goNext() {
+        index = (index + 1) % slideCount;
+        slider.style.transform = `translateX(-${index * 100}%)`;
+      }
+    
+      setInterval(goNext, 5000); // 5 seconds
+    </script>
+    
+      
+
+</body>
+</html>
