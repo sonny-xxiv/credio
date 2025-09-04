@@ -5,22 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Login </title>
     <link href="./output.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/bb4794ae2d.js" crossorigin="anonymous"></script>
 </head>
 <body class="bg-gradient-to-tr from-[#0c0f17] via-[#224093] to-[#012689] bg-no-repeat bg-cover bg-center h-[100vh] w-full">
     <div class="flex justify-center items-center pt-15">
         <div class="bg-white h-[20rem] w-[28rem] mt-20 rounded-xl">
             <div class="mt-9 text-center font-bold text-3xl text-[#030c22]"> Login </div>
     
-            <div class="flex  flex-col ml-17">
-                <input type="text"  placeholder="Email address" class=" mt-5 hover:border-orange-500 border border-[#969595] w-[20rem] rounded-[4px] placeholder:text-xs h-7 text-sm text-[#030c22] pl-2 ">
-                <input type="password" placeholder="Password" class=" mt-4 border hover:border-orange-500 border-[#969595] w-[20rem] rounded-[4px] placeholder:text-xs text-sm text-[#030c22] pl-2 h-7 ">
-               
-                <div class="bg-[#030c22] hover:text-orange-500 text-white text-[12px] font-semibold text-center w-[20rem] h-7 rounded-[4px] pt-1 mt-5"> Login </div>
+            <div class="flex flex-col ml-17">
+                <input type="email" id="email" placeholder="Email address" 
+                       class="mt-5 hover:border-orange-500 border border-[#969595] w-[20rem] rounded-[4px] placeholder:text-xs h-7 text-sm text-[#030c22] pl-2 focus:outline-none focus:border-orange-500">
                 
+                <!-- Password Input with Eye Icon -->
+                <div class="relative mt-4">
+                    <input type="password" id="password" placeholder="Password" 
+                           class="border border-[#969595] w-[20rem] rounded-[4px] hover:border-orange-500 placeholder:text-xs text-sm text-[#030c22] pl-2 pr-10 h-7 focus:outline-none focus:border-orange-500">
+                    
+                    <span id="passwordEyeContainer" class="absolute right-17 top-1/2 transform -translate-y-1/2 cursor-pointer text-gray-400 hover:text-gray-600 hidden">
+                        <i id="passwordEye" class="fa-solid fa-eye text-sm"></i>
+                    </span>
+                </div>
+               
+                <button onclick="loginUser()" class="bg-[#030c22] hover:text-orange-500 hover:cursor-pointer text-white text-[12px] font-semibold text-center w-[20rem] h-7 rounded-[4px] pt-1 mt-5"> 
+                    Login 
+                </button>
         </div>
-        <p class="text-[12px] text-center text-[#030c22] mt-1.5 font-semibold"> Don't have an account? Sign Up  <span class="text-orange-500 "> <a href="index.html"> Here </a></span> </p>
-            </div>
+        <p class="text-[12px] text-center text-[#030c22] mt-1.5 font-semibold"> 
+            Don't have an account? Sign Up 
+            <span class="text-orange-500"> 
+                <a href="index.html"> Here </a>
+            </span> 
+        </p>
+        </div>
     </div>
     
+    <script src="script.js"></script>
 </body>
 </html>
